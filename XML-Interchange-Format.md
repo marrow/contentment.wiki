@@ -41,6 +41,8 @@ class Something:
 	__xml__ = export
 ```
 
+An accessor property is provided to retrieve the non-recursive XML representation named `as_xml`, to match `as_html`, `as_json`, and friends.
+
 
 # Assets
 
