@@ -92,3 +92,22 @@ Because metadata may be of a variety of types, if it is not a unicode string or 
 ## Children
 
 All `Asset` instances **may** contain child `Asset` instances. These would be encoded after any other properties are. The "path" of an `Asset` is determined by the combination of its name and the names of its parent elements.
+
+
+# Page
+
+Pages are containers for layout and general site content. They are an Asset containing a linear list of blocks. An example encoded page would be:
+
+```xml
+<Page name="terms">
+	<title lang="en">Terms of Service</title>
+	
+	<ReferenceBlock target="/theme/part/header" />
+	<TextBlock>
+		<content lang="en"><![CDATA[Content would go here.]]></content>
+	</TextBlock>
+	<ReferenceBlock target="/theme/part/footer" />
+</Page>
+```
+
+Notably, `Asset` contributions towards the exported XML are everything except the series of Blocks. Blocks behave according to the `Asset` encoding rules with regards to which attributes to supply as XML attributes, and which to populate as nested tags. In the above example, `content` is a translated attribute, but because `TextBlock` expects HTML content (which would require excessive encoding), it mandates wrapping of those values in CDATA.
