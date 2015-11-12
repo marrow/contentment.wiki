@@ -54,11 +54,13 @@ The `Asset` base class defines the bulk of the export machinery for itself and i
 
 ## XML Attributes
 
-Attributes of `Asset` instances fall into three categories: simple, complex, or compound.  Simple attributes are stored as XML attributes. Complex and compound attributes are stored as discrete tags. Translated text or the arbitrary metadata `properties` are examples of compound types.
+Attributes of `Asset` instances fall into three categories: simple, complex, or compound:
 
-* **Simple** types are generally the fundamental ones, unicode text, numbers, etc., that do not represent a container for other values.
-* **Complex** types are ones for which the value (really its class) has overridden export behaviour.
-* **Compound** types represent containers for other values.
+* **Simple** types are generally the fundamental ones, unicode text, numbers, etc., that do not represent a container for other values. These are stored as attributes on the containing XML tag. 
+
+* **Complex** types are ones for which the value (really its class) has overridden export behaviour. 
+
+* **Compound** types represent containers for other values. Both complex and compound types are stored as discrete child tags.
 
 
 ### Translated Attributes
