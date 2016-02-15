@@ -70,7 +70,7 @@ Typically used to confirm some action was taken.
 {
 	"success": Boolean,
 	"scope": undefined | String,
-	"policy": undefined | "replace" | "push",
+	"policy": undefined | "keep" | "replace" | "push",
 	"level": undefined | "success" | "info" | "warning" | "danger",
 	"precedence": undefined | "normal" | "sticky" | "modal",
 	"ref": undefined | String,
