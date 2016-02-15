@@ -34,6 +34,7 @@ A typical example, an action to delete a user:
 {
 	"action": "confirm",  // Fixed value.
 	"title": undefined | String,  // Optional modal title to override default.
+	"ref": undefined | String,
 	"message": String,  // Principal confirmation message to display.
 	"dismiss": String,
 	"actions": undefined | [  // Populate as required.
@@ -52,6 +53,7 @@ Continuing the example from earlier, this would be a "confirm user deletion" dia
 	"dismiss": "Cancel",
 	"actions": [{
 			"label": "Delete",
+			"ref": "delete-user",
 			"action": "fetch",
 			"url": "/user/amcgregor",
 			"verb": "delete",
@@ -71,6 +73,7 @@ Typically used to confirm some action was taken.
 	"policy": undefined | "replace" | "push",
 	"level": undefined | "success" | "info" | "warning" | "danger",
 	"precedence": undefined | "normal" | "sticky" | "modal",
+	"ref": undefined | String,
 	"title": undefined | String,
 	"message": String,
 	"actions": undefined | [
