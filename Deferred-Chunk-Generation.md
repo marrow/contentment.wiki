@@ -138,8 +138,6 @@ def deferred_stream(context, timeout, input, encoding=None, errors='strict'):
 						endpoint = endpoint,
 						placeholder = id(chunk),
 					)
-	
-	return input
 ```
 
 
